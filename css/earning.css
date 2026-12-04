@@ -48,6 +48,25 @@
 .book-questions h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 2rem; }
 .book-questions h3 { font-size: 1.4rem; margin: 1.7rem 0 0.5rem; }
 .book-questions p { color: var(--gray-300); }
+.opening-excerpt--chapter {
+    max-width: 680px;
+    padding: 2rem 2.25rem;
+    font-size: clamp(1.06rem, 1.9vw, 1.24rem);
+    line-height: 1.82;
+    color: var(--white);
+    text-align: left;
+}
+.opening-excerpt--chapter p + p { margin-top: 1.05rem; }
+.opening-excerpt--chapter .scene-break {
+    margin: 2rem 0;
+    text-align: center;
+    letter-spacing: 0.4em;
+    color: var(--amber-light);
+}
+.sample-formats {
+    text-align: center;
+    margin: -0.75rem 0 1.25rem;
+}
 a:focus-visible, button:focus-visible { outline: 2px solid var(--amber-light); outline-offset: 5px; }
 @media (max-width: 768px) {
     .nav-toggle { position: relative; z-index: 1; }
