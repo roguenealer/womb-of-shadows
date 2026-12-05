@@ -10,13 +10,11 @@
         B0HJC25573: { book: 'the-frequency', format: 'hardcover' }
     };
 
-    /* Verified Amazon Attribution tags for "Peter Neal Reader Website" (Display).
-       Book One slots are left null until dedicated womb-website-sample tags are created
-       in Amazon Attribution Console — never reuse X or TikTok tags here. */
+    /* Verified Amazon Attribution tags for "Peter Neal Reader Website" (Display). */
     var websiteAttributionTags = {
-        B0HJBRHK89: null, // TODO: paste maas_adg_... for womb-website-sample (Kindle)
-        B0HJBP416M: null, // TODO: paste maas_adg_... for womb-website-sample-paperback
-        B0HJBM15NW: null, // TODO: paste maas_adg_... for womb-website-sample-hardcover
+        B0HJBRHK89: 'maas_adg_B9524CBB7520FDCA57A3A3270637D33A_afap_abs',
+        B0HJBP416M: 'maas_adg_122546E3C11B93C8C95C79D30B43CA83_afap_abs',
+        B0HJBM15NW: 'maas_adg_634C9B41B6BEF77B6EFA519F6AEE29EA_afap_abs',
         B0HJBS8TWX: 'maas_adg_F9F01D394EA8506BD37765C0448ECB5F_afap_abs',
         B0HJBMNSQB: 'maas_adg_78A0ACF3574F631920B4A6AD171662AF_afap_abs',
         B0HJC25573: 'maas_adg_E61DF5690831A8154C914506E66F4F64_afap_abs'
